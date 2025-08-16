@@ -1,4 +1,4 @@
-#project on inhertance based on vehicle management 
+#project on inheritance based on vehicle management 
 class Vehicle:
     def __init__(self, brand, model):
         self.brand = brand

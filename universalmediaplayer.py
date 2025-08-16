@@ -1,3 +1,4 @@
+#duck typing implementation in python
 class Song:
     def play(self):
         print("song is playing")
